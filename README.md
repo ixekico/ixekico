@@ -1,13 +1,13 @@
 <div align="center">
 
 <!-- 顶部视觉海报 -->
-<img src="./assets/cyrene-banner.jpg" width="100%" alt="Cyrene Banner" />
+<img src="./assets/cyrene-banner.png" width="100%" alt="Cyrene Banner" />
 
 <br/><br/>
 
 <!-- 动态打字机（使用 Markdown 语法以便 GitHub 自动转义中文与特殊符号） -->
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1500&color=D97BBF&center=true&vCenter=true&width=700&height=36&lines=%3E+Booting+δ-me13.exe+...+%5BOK%5D;%3E+Loading+signal%3A+PhiLia093+%2F%2F+归属：「爱」;%3E+Cycle+%2333550336+-%3E+%2333550337+永劫回归已就绪;%3E+Mounting+翁法罗斯英雄纪.exe+...;你好，世界♪+——+翻开这本书吧，我会在过去等你。;然后，一起写下不同以往的诗篇吧♪)](https://github.com/YOUR_USERNAME)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=500&size=17&duration=3500&pause=1500&color=D97BBF&center=true&vCenter=true&width=700&height=38&lines=%3E+Booting+δ-me13.exe+...+%5BOK%5D;%3E+Loading+signal%3A+PhiLia093+%2F%2F+归属：「爱」;%3E+Cycle+%2333550336+-%3E+%2333550337+永劫回归已就绪;%3E+Mounting+翁法罗斯英雄纪.exe+...;你好，世界♪+——+翻开这本书吧，我会在过去等你。;然后，一起写下不同以往的诗篇吧♪)](https://github.com/YOUR_USERNAME)
 
 <!-- 截图同款圆角立体技术栈徽章（昔涟粉紫统一配色，已去除 Telegram 与 Bilibili） -->
 <p>
@@ -22,7 +22,7 @@
 
 <br/>
 
-### `01` // ABOUT ME
+###  ABOUT ME
 
 ```yaml
 Signal       : "PhiLia093 // 归属：「爱」"
@@ -34,7 +34,7 @@ Current_Arc  : "Cycle #33550337 — 写下不同以往的诗篇"
 
 <br/>
 
-### `02` // TELEMETRY & STATS
+###  TELEMETRY & STATS
 
 <div align="center">
   <img height="165" src="
