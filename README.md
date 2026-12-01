@@ -22,19 +22,4 @@
 
 <br/>
 
-###  ABOUT ME
 
-```yaml
-Signal       : "PhiLia093 // 归属：「爱」"
-Archive_ID   : "#0673 / LILAC"
-Operator     : "你的昵称"
-Tech_Stack   : "Python · C++ · C# · TypeScript · HTML5"
-Current_Arc  : "Cycle #33550337 — 写下不同以往的诗篇"
-```
-
-<br/>
-
-###  TELEMETRY & STATS
-
-<div align="center">
-  <img height="165" src="
